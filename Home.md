@@ -1,1 +1,1 @@
-Welcome to the flaskomics wiki!
+Welcome to the AskOmics wiki!
